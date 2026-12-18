@@ -1,32 +1,32 @@
-# Marcelo Boff — Portfólio
+# Marcelo Boff — Portfolio
 
-Site pessoal de [Marcelo Boff](https://marcelo-boff.vercel.app), desenvolvedor full stack (Top 3% Toptal).
+Personal website of [Marcelo Boff](https://marcelo-boff.vercel.app), full stack developer (Toptal Top 3%).
 
-## Objetivo
+## Goal
 
-Apresentar, de forma simples e direta, quem eu sou profissionalmente: experiência, stack do dia a dia, formação e certificações, com um canal de contato para novos projetos. O site é bilíngue (português e inglês).
+A simple, direct introduction to who I am professionally: experience, day-to-day stack, education and certifications, plus a way to get in touch about new projects. The site is bilingual (English and Portuguese).
 
-## Como é construído
+## How it's built
 
-- **Next.js 16** (App Router) com **React 19** e **TypeScript**
-- **Tailwind CSS v4** para o estilo
-- Rotas por idioma em `src/app/[lang]` (`/br` e `/en`); os textos ficam em `src/lib/dictionaries`
-- Animações feitas à mão com CSS e `IntersectionObserver`, sem bibliotecas, respeitando o "reduzir movimento" do sistema
-- Formulário de contato que envia e-mail via rota de API (`src/app/api/contact`)
-- Deploy na **Vercel**
+- **Next.js 16** (App Router) with **React 19** and **TypeScript**
+- **Tailwind CSS v4** for styling
+- Localized routes under `src/app/[lang]` (`/en` and `/br`); all copy lives in `src/lib/dictionaries`
+- Hand-written animations with CSS and `IntersectionObserver`, no animation libraries, respecting the system's reduced-motion setting
+- Contact form that sends email through an API route (`src/app/api/contact`)
+- Deployed on **Vercel**
 
-## Rodando localmente
+## Running locally
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-Acesse http://localhost:3000.
+Open http://localhost:3000.
 
-Para o formulário de contato funcionar, crie um `.env.local` com:
+For the contact form to work, create a `.env.local` with:
 
 ```
-GMAIL_EMAIL=seu-email@gmail.com
-GMAIL_PASSWORD=sua-senha-de-app
+GMAIL_EMAIL=your-email@gmail.com
+GMAIL_PASSWORD=your-app-password
 ```
