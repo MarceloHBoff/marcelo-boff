@@ -1,104 +1,195 @@
 {
+  "metadata": {
+    "title": "Marcelo Boff | Senior Software Engineer",
+    "description": "Marcelo Boff, Senior Software Engineer with 7+ years of experience building scalable web and mobile applications with React, TypeScript, Next.js, Node.js and .NET."
+  },
   "header": {
     "about": "About",
     "skills": "Skills",
-    "experiences": "Experiences",
+    "experiences": "Experience",
+    "education": "Education",
     "contact": "Contact"
   },
-  "about": [
-    "Hello, I'm <strong class='text-white'>Marcelo Henrique Boff.</strong>",
-    "I started my career as a <strong class='text-white'>Developer</strong> in 2018, as an intern after graduating as an Electronics Technician.",
-    "Today I work as <strong class='text-white'>Tech Lead at VetTech Soluções em Tecnologia</strong>, being responsible for project management and development",
-    "In addition to programming, I have practical experience with tax information and <strong class='text-white'>Business Management</strong>, and from studying I have knowledge in the area <strong class='text-white'>Finance and investments. </strong>",
-    "In my leisure time I like to practice <strong class='text-white'>Physical Activity</strong> such as going to the gym, watching series and films, and keeping up to date with the latest events in <strong class='text-white'>World of programming</strong>, in addition to studying the financial area and investments."
-  ],
-  "skills": {
-    "database": "Database",
-    "other": "Other"
+  "hero": {
+    "available": "Available for new projects",
+    "role": "Senior Software Engineer",
+    "intro": "For 7+ years I've been taking web and mobile products from architecture to deployment, for companies in Brazil and abroad. Currently at <strong>Artemis</strong>, working with React, TypeScript, Node.js, .NET and AI-powered workflows.",
+    "location": "Novo Hamburgo, RS · Brazil",
+    "languages": "Portuguese (native) · English (professional)",
+    "cta": "Let's talk",
+    "toptal": "Top 3% Talent · Toptal"
   },
-  "experiences": {
-    "wss": {
-      "position": "Offensive Security and Cybersecurity Operations Pathway V",
-      "time": "Feb/2023 - Dec/2023",
+  "highlights": {
+    "title": "What I bring",
+    "years": "years of experience",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "International experience",
+        "text": "Projects for clients abroad, working with remote teams, communicating in English across different time zones."
+      },
+      {
+        "icon": "shield",
+        "title": "Secure development",
+        "text": "Background in Offensive Security and Cybersecurity Operations applied day to day: applications built to withstand web attacks, with access control, cryptography and best practices from the architecture up."
+      },
+      {
+        "icon": "trend",
+        "title": "Impact at scale",
+        "text": "Digital prescriptions used by 500+ clinics, an app for 5,000+ users, 20% faster load times and third-party licensing costs cut to zero."
+      }
+    ]
+  },
+  "skillsSection": {
+    "title": "Everyday toolkit",
+    "subtitle": "From AI in the development workflow to the app in the user's pocket."
+  },
+  "skills": {
+    "ai": "AI",
+    "database": "Data",
+    "cloud": "Cloud & DevOps"
+  },
+  "experienceSection": {
+    "current": "Current"
+  },
+  "experiences": [
+    {
+      "company": "Artemis",
+      "position": "Senior Software Engineer",
+      "time": "Jan/2026 - Present",
+      "location": "",
       "text": [
-        "Introduction to Offensive Security and Cybersecurity Operations",
-        "Security in Operating Systems",
-        "Network Structures and Protocols for Cybersecurity",
-        "Network Attacks and Threats",
-        "Cryptography and Defense and Protection Techniques",
-        "Offensive Security I: Introduction and Key Aspects",
-        "Offensive Security II: Recognitions",
-        "Security Monitoring",
-        "Offensive Security III: Exploits and External Strategy",
-        "Incident Analysis, Treatment and Response",
-        "Offensive Security IV: Web and Post-Exploitation Strategy",
-        "Offensive Security V: Internal Strategy",
-        "Supervision in Offensive Security and Cybersecurity Practices"
+        "Took ownership of key product initiatives from requirements gathering through deployment, collaborating with cross-functional teams to deliver high-quality features on schedule and aligned with business goals",
+        "Developed and launched a new <strong class='text-white'>CRM module</strong> using React, TypeScript and Node.js, centralizing customer relationship workflows and improving operational efficiency for internal teams",
+        "Designed and built a <strong class='text-white'>dynamic contract generation platform</strong>, enabling customizable templates, automated document creation and reducing manual administrative work",
+        "Designed and developed a <strong class='text-white'>project file management module</strong>, enabling centralized storage, organization and secure access to project documents, improving collaboration and traceability"
       ]
     },
-    "vettech": {
-      "position": "Tech Lead",
-      "time": "Sep/2020 - Current (VetTech)",
+    {
+      "company": "VetTech",
+      "position": "Senior Software Engineer",
+      "time": "Jan/2022 - Jan/2026",
+      "location": "Novo Hamburgo, RS, Brazil",
       "text": [
-        "Worked as <strong class='text-white'>Tech Lead</strong> and <strong class='text-white'>Developer</strong>",
-        "Development of improvements and problem corrections in <strong class='text-white'>Management Software</strong> for the company's pharmacies",
-        "System development for <strong class='text-white'>Visit Management</strong>",
-        "Development of an application for <strong class='text-white'>Charity rides with geolocation</strong>",
-        "Application development for <strong class='text-white'>Pet and Veterinary Control</strong>",
-        "Development of <strong class='text-white'>API for issuing invoices and service invoices</strong>"
+        "Developed a <strong class='text-white'>digital prescription web application</strong> using React, TypeScript, C# with .NET 8 and digital certificate integration, ensuring regulatory compliance; <strong class='text-white'>now used by over 500 clinics</strong>",
+        "Built a <strong class='text-white'>cross-platform mobile app</strong> (React Native, Expo) that expanded access to services for <strong class='text-white'>5,000+ pet owners and veterinary professionals</strong> within the first year",
+        "Optimized system performance by reducing unnecessary database calls, <strong class='text-white'>cutting load times by 20%</strong>",
+        "Developed a new core architecture with <strong class='text-white'>Clean Architecture and Domain-Driven Design (DDD)</strong>, reducing code duplication by 30%, simplifying CRUD operations and speeding up onboarding of new developers",
+        "Built streamlined <strong class='text-white'>CI/CD pipelines with Azure DevOps</strong>, enabling more frequent and reliable releases",
+        "Improved scalability and code quality by applying SOLID principles, design patterns and layered architecture"
       ]
     },
-    "inlite": {
-      "position": "Tech Lead",
-      "time": "Apr/2023 - Current (Inlite)",
+    {
+      "company": "VetTech",
+      "position": "Full Stack Software Engineer",
+      "time": "Sep/2019 - Dec/2021",
+      "location": "Novo Hamburgo, RS, Brazil",
       "text": [
-        "Worked as <strong class='text-white'>Tech Lead</strong> and <strong class='text-white'>Developer</strong>",
-        "Development of software for iteration with the company's equipment via serial communication, along with other features such as storage and management of files exported from the device",
-        "Development of <strong class='text-white'>IOS and Android Application</strong> for iteration with the company's equipment via <strong class='text-white'>Bluetooth</strong> communication"
+        "Developed a <strong class='text-white'>scheduling and client management platform</strong> (React, TypeScript, .NET Core) that improved operational efficiency for veterinary clinics",
+        "Built an internal <strong class='text-white'>invoicing module</strong> in .NET Core to replace a third-party service, <strong class='text-white'>cutting licensing costs to zero</strong>",
+        "Optimized ERP module performance by applying frontend best practices (memoization, state management), resulting in faster and smoother user interfaces",
+        "Developed a <strong class='text-white'>Role-Based Access Control (RBAC)</strong> system, strengthening security and usability across multiple user levels"
       ]
     },
-    "rocketSeat": {
-      "position": "Full Stack Course in Typescript",
-      "time": "Jan/2019 - Dec/2019",
+    {
+      "company": "Rech Informática",
+      "position": "Software Engineer",
+      "time": "Nov/2018 - Sep/2019",
+      "location": "Novo Hamburgo, RS, Brazil",
       "text": [
-        "React (Typescript)",
-        "React Native (Typescript)",
-        "NodeJS (Typescript)"
+        "Developed and maintained ERP modules related to <strong class='text-white'>fiscal management</strong> using COBOL, ensuring compliance with local regulations",
+        "Implemented <strong class='text-white'>SOAP-based services</strong> for integration with Brazilian tax authorities (NF-e and SPED)",
+        "Improved maintainability of legacy code by applying clean coding practices and documentation"
       ]
     },
-    "rech": {
-      "position": "Developer",
-      "time": "Oct/2018 - Sep/2020 (Rech Informática)",
+    {
+      "company": "Rech Informática",
+      "position": "Trainee",
+      "time": "Feb/2018 - Nov/2018",
+      "location": "Novo Hamburgo, RS, Brazil",
       "text": [
-        "Worked as <strong class='text-white'>Developer</strong>",
-        "Participation in the team responsible for the company's <strong class='text-white'>Tax Information</strong> module",
-        "Development of improvements and problem corrections in the company's <strong class='text-white'>Management Software</strong>",
-        "Direct contact with problems reported by system users",
-        "<strong class='text-white'>Intern supervision</strong> integrated into the work team"
+        "Developed new features for the company's ERP using COBOL"
       ]
-    },
-    "rechTrainee": {
-      "position": "Intern",
-      "time": "Jan/2018 - Oct/2018 (Rech Informática as Intern)",
-      "text": [
-        "Training in the programming language used in the company (COBOL)",
-        "Development of improvements and problem corrections in the company's <strong class='text-white'>Management Software</strong>"
-      ]
-    },
-    "liberato": {
-      "position": "Student",
-      "time": "Jan/2014 - Dec/2017",
-      "text": ["Technical course in Electronics"]
     }
+  ],
+  "education": {
+    "title": "Education & Certifications",
+    "educationTitle": "Education",
+    "certificationsTitle": "Certifications",
+    "details": "Show modules",
+    "items": [
+      {
+        "institution": "Rocketseat",
+        "course": "Bootcamp, Full Stack Development",
+        "time": "Jan/2023 - Dec/2023",
+        "text": [
+          "React (TypeScript)",
+          "React Native (TypeScript)",
+          "Node.js (TypeScript)"
+        ]
+      },
+      {
+        "institution": "Fundação Escola Técnica Liberato Salzano Vieira da Cunha",
+        "course": "Electronics Technician",
+        "time": "Jan/2014 - Dec/2017",
+        "text": []
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Claude Code in Action",
+        "time": "",
+        "text": []
+      },
+      {
+        "name": "AI Capabilities and Limitations",
+        "time": "",
+        "text": []
+      },
+      {
+        "name": "Building SaaS with Next.js and RBAC",
+        "time": "",
+        "text": []
+      },
+      {
+        "name": "Mastering Tailwind",
+        "time": "",
+        "text": []
+      },
+      {
+        "name": "Offensive Security Course and Cybersecurity Operations V",
+        "time": "Feb/2023 - Dec/2023",
+        "text": [
+          "Introduction to Offensive Security and Cybersecurity Operations",
+          "Security in Operating Systems",
+          "Network Structures and Protocols for Cybersecurity",
+          "Network Attacks and Threats",
+          "Cryptography and Defense and Protection Techniques",
+          "Offensive Security I: Introduction and Key Aspects",
+          "Offensive Security II: Recognitions",
+          "Security Monitoring",
+          "Offensive Security III: Exploits and External Strategy",
+          "Incident Analysis, Treatment and Response",
+          "Offensive Security IV: Web and Post-Exploitation Strategy",
+          "Offensive Security V: Internal Strategy",
+          "Supervision in Offensive Security and Cybersecurity Practices"
+        ]
+      }
+    ]
   },
   "contact": {
-    "emailPlaceholder": "Enter your contact email...",
-    "subjectPlaceholder": "Enter the subject...",
-    "send": "Send",
-    "social": "Social Networks",
-    "contact": "Contact me",
+    "emailPlaceholder": "you@company.com",
+    "subjectPlaceholder": "Tell me about the project…",
+    "send": "Send message",
     "emailValidation": "Please enter a valid email address!",
     "subjectValidation": "Enter the subject please!",
-    "emailSuccess": "Thank you for contacting us, you will receive a response as soon as possible!"
-  }
+    "emailSuccess": "Thank you for contacting us, you will receive a response as soon as possible!",
+    "sending": "Sending...",
+    "emailError": "Could not send your message. Please try again later.",
+    "title": "Let's build something together?",
+    "subtitle": "Tell me a bit about your project or role. I'll get back to you as soon as possible.",
+    "emailLabel": "Your email",
+    "messageLabel": "Message"
+  },
+  "footer": "Built with Next.js, Tailwind and a bit of coffee."
 }

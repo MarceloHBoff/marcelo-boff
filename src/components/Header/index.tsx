@@ -1,48 +1,87 @@
-import Image from "next/image";
+import Link from "next/link";
 
-import { LangProps } from "@/@types";
+import { i18n } from "@/../i18n.config";
+import type { LangProps } from "@/@types";
+import { GitHubIcon, LinkedInIcon } from "@/components/Icons";
 import { getDictionary } from "@/lib/dictionary";
+import { GITHUB_URL, LINKEDIN_URL } from "@/lib/links";
 
-import HeaderItem from "./HeaderItem";
+const iconLink =
+  "flex size-9 items-center justify-center rounded-lg border border-line text-body transition-all hover:-translate-y-0.5 hover:border-accent hover:text-accent";
 
 export default async function Header({ lang }: LangProps) {
   const { header } = await getDictionary(lang);
 
+  const links = [
+    { href: "#about", text: header.about },
+    { href: "#skills", text: header.skills },
+    { href: "#experiences", text: header.experiences },
+    { href: "#education", text: header.education },
+    { href: "#contact", text: header.contact },
+  ];
+
   return (
-    <header className="fixed w-full flex justify-between bg-orange-500 p-4 font-bold text-slate-100 px-6 2xl:px-56 z-50">
-      <Image src="/logo.svg" alt="Marcelo Boff" width={25} height={25} />
-
-      <HeaderItem href="#about" text={header.about} />
-      <HeaderItem href="#skills" text={header.skills} />
-      <HeaderItem href="#experiences" text={header.experiences} />
-      <HeaderItem href="#contact" text={header.contact} />
-
-      <div className="flex">
-        <a
-          href="/br"
-          className="cursor-pointer bg-white hover:opacity-75 transition-all mr-2 w-12 h-7"
-        >
-          <Image
-            className="bg-orange-500 w-full h-full"
-            src="/language/brazil.svg"
-            alt="Portuguese"
-            width={10}
-            height={10}
-          />
+    <header className="sticky top-0 z-50 border-b border-line bg-ink/85 backdrop-blur-md">
+      <nav className="mx-auto flex max-w-[1120px] items-center gap-6 px-6 py-3.5">
+        <a href="#top" className="font-mono text-[15px] font-bold text-fg">
+          ~/marcelo<span className="animate-blink text-accent">_</span>
         </a>
-        <a
-          href="/en"
-          className="cursor-pointer bg-white hover:opacity-75 transition-all mr-2 w-12 h-7"
-        >
-          <Image
-            className="bg-orange-500 w-full h-full"
-            src="/language/usa.svg"
-            alt="English"
-            width={10}
-            height={10}
-          />
-        </a>
-      </div>
+
+        <div className="hidden flex-1 flex-wrap gap-5 font-mono text-[13px] md:flex">
+          {links.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="text-muted transition-colors hover:text-accent"
+            >
+              ./{link.text.toLowerCase()}
+            </a>
+          ))}
+        </div>
+
+        <div className="ml-auto flex items-center gap-2 md:ml-0">
+          <a
+            href={LINKEDIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className={iconLink}
+          >
+            <LinkedInIcon size={17} />
+          </a>
+          <a
+            href={GITHUB_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            className={iconLink}
+          >
+            <GitHubIcon size={17} />
+          </a>
+
+          <div className="flex overflow-hidden rounded-lg border border-line font-mono text-xs">
+            {i18n.locales.map((locale) => (
+              <Link
+                key={locale}
+                href={`/${locale}`}
+                aria-current={locale === lang ? "page" : undefined}
+                className={
+                  locale === lang
+                    ? "bg-accent px-2.5 py-2 font-bold text-ink"
+                    : "px-2.5 py-2 text-muted transition-colors hover:text-fg"
+                }
+              >
+                {locale === "br" ? "PT" : "EN"}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </nav>
+
+      <div
+        aria-hidden="true"
+        className="scroll-progress absolute inset-x-0 -bottom-px h-0.5 bg-gradient-to-r from-accent to-[#25a9ef]"
+      />
     </header>
   );
 }

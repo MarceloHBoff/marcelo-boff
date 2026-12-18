@@ -1,31 +1,28 @@
-"use client";
+import { notFound } from "next/navigation";
 
-import { ParamsLangProps } from "@/@types";
-import RevealEffect from "@/components/RevealEffect";
+import { isLocale } from "@/../i18n.config";
 
-import About from "./About";
 import Contact from "./Contact";
+import Education from "./Education";
 import Experience from "./Experience";
+import Hero from "./Hero";
+import Highlights from "./Highlights";
+import Marquee from "./Marquee";
 import Skill from "./Skill";
 
-export default function Home({ params: { lang } }: ParamsLangProps) {
+export default async function Home({ params }: PageProps<"/[lang]">) {
+  const { lang } = await params;
+  if (!isLocale(lang)) notFound();
+
   return (
-    <main className="p-4 2xl:py-10 2xl:px-20 flex flex-col">
-      <RevealEffect>
-        <About lang={lang} />
-      </RevealEffect>
-
-      <RevealEffect>
-        <Skill lang={lang} />
-      </RevealEffect>
-
-      <RevealEffect>
-        <Experience lang={lang} />
-      </RevealEffect>
-
-      <RevealEffect>
-        <Contact lang={lang} />
-      </RevealEffect>
+    <main>
+      <Hero lang={lang} />
+      <Highlights lang={lang} />
+      <Skill lang={lang} />
+      <Experience lang={lang} />
+      <Education lang={lang} />
+      <Marquee />
+      <Contact lang={lang} />
     </main>
   );
 }
